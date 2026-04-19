@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Pomodoro Timer
+Comment=Pomodoro timer with system tray support
+Exec=python3 /path/to/project/pomodoro/main.py
+Icon=/path/to/project/assets/work.svg
+Terminal=false
+Type=Application
+Categories=Utility;TimeUtility;
+Keywords=timer;pomodoro;productivity;
+StartupNotify=true
